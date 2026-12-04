@@ -39,7 +39,7 @@ int main(){
                 if(first[i][y] == first[i][j])
                     duplicate = 1;
             if(found && !duplicate)
-                printf("%d ", first[i][j]);
+                printf("%d  ", first[i][j]);
         }
     }
 
